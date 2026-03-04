@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-vcs"
+version = "0.2.1"
+description = "Version control and benchmarking for LLM prompts"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.28"]
+
+[project.scripts]
+pvcs = "promptvcs.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
